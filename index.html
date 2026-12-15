@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#061425">
+<title>潮声未尽 · 第十三声钟</title>
+<link rel="icon" href="assets/sigil.svg">
+<link rel="preload" as="image" href="assets/overture.png">
+<link rel="stylesheet" href="src/main.css">
+</head>
+<body>
+<div id="ambience"></div>
+<main id="stage" aria-label="潮声未尽">
+  <canvas width="1600" height="900" id="world"></canvas>
+  <div id="ui"></div><div id="pane"></div><div id="corners"></div>
+  <div id="notice" role="status"></div><div id="curtain"></div>
+  <div id="loading"><img src="assets/sigil.svg" width="96" alt=""><p>潮 声 未 尽</p><progress value="0" max="8"></progress></div>
+</main>
+<script src="src/combat.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/story.js"></script>
+<script src="src/state.js"></script>
+<script src="src/art.js"></script>
+<script src="src/ui.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
